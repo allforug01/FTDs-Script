@@ -1,0 +1,5 @@
+device_name,mgmt_ip,default_username,default_password,access_control_policy,licenses,performance_tier,acp_default_action,labels
+FTD-SITE-001,192.0.2.11,admin,,ACP-Site-001,BASE;THREAT,FTDv30,BLOCK,west
+FTD-SITE-002,192.0.2.12,admin,env:SITE002_DAY0_PW,ACP-Site-002,BASE,FTDv10,BLOCK,west
+FTD-SITE-003,192.0.2.13,admin,Admin123,ACP-Branch-Shared,BASE;THREAT;URLFilter,FTDv30,BLOCK,east
+FTD-SITE-004,192.0.2.14,admin,,ACP-Branch-Shared,BASE,FTDv30,,east
